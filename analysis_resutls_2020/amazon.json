@@ -1,0 +1,9 @@
+{
+  "CompanyName": "Amazon.com, Inc.",
+  "Scope1_tCO2e_M": 5760000,
+  "Scope2_tCO2e_M": 5500000,
+  "Scope3_tCO2e_M": 39910000,
+  "RenewableEnergy_%_Target": 100,
+  "RenewableTargetYear_T": 2025,
+  "NetZeroTargetYear_T": 2040
+}

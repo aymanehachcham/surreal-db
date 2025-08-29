@@ -1,0 +1,35 @@
+{
+    "name": "Amazon.com Inc.",
+    "url": "https://www.responsibilityreports.com/Company/amazoncom-inc",
+    "industry": "Specialty Retail, Other",
+    "sector": "Consumer Goods",
+    "ticker": "AMZN",
+    "exchange": "NASDAQ",
+    "employees": "10,000+ Employees",
+    "location": "Based in Seattle, Washington",
+    "description": "Amazon.com, Inc. operates as an online retailer in North America and internationally. It operates retail Web sites, including amazon.com and amazon.ca. The company serves consumers through its retail Web sites and focuses on selection, price, and convenience. It also offers programs that enable sellers to sell their products on its Web sites, and their own branded Web sites. In addition … More , the company serves developer customers through Amazon Web Services, which provides access to technology infrastructure that developers can use to enable virtually various type of business.",
+    "csr_urls": [
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NASDAQ_AMZN_2023.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NASDAQ_AMZN_2022.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NASDAQ_AMZN_2021.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NASDAQ_AMZN_2020.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/a/NASDAQ_AMZN_2019.pdf"
+    ],
+    "csr_paths": [
+        "data_lobbying/Amazon.com Inc./NASDAQ_AMZN_2023.pdf",
+        "data_lobbying/Amazon.com Inc./NASDAQ_AMZN_2022.pdf",
+        "data_lobbying/Amazon.com Inc./NASDAQ_AMZN_2021.pdf",
+        "data_lobbying/Amazon.com Inc./NASDAQ_AMZN_2020.pdf",
+        "data_lobbying/Amazon.com Inc./NASDAQ_AMZN_2019.pdf"
+    ],
+    "csr_years": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019"
+    ],
+    "number_of_csrs": 5,
+    "min_year": "2019",
+    "max_year": "2023"
+}

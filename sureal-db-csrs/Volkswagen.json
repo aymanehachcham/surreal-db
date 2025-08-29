@@ -1,0 +1,44 @@
+{
+    "name": "Volkswagen Group",
+    "url": "https://www.responsibilityreports.com/Company/volkswagen-group",
+    "industry": "Auto Manufacturers - Major",
+    "sector": "Consumer Goods",
+    "ticker": "VWAGY",
+    "exchange": "OTC",
+    "employees": "10,000+ Employees",
+    "location": "Based in Wolfsburg, Germany",
+    "description": "The Volkswagen Group with its headquarters in Wolfsburg, Germany is one of the worldâs leading manufacturers of automobiles and commercial vehicles. They use cookies to help you get the most out of their website and to improve their communication with you. Required cookies help to make a website operational by enabling basic functions such as page navigation and access to secure areas of … More the website. The website cannot function properly without these cookies.",
+    "csr_urls": [
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/OTC_VWAGY_2023.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2022.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2021.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2020.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2019.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2018.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2017.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/v/OTC_VWAGY_2016.pdf"
+    ],
+    "csr_paths": [
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2023.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2022.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2021.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2020.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2019.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2018.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2017.pdf",
+        "data_lobbying/Volkswagen Group/OTC_VWAGY_2016.pdf"
+    ],
+    "csr_years": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016"
+    ],
+    "number_of_csrs": 8,
+    "min_year": "2016",
+    "max_year": "2023"
+}

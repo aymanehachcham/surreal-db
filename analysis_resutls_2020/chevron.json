@@ -1,0 +1,10 @@
+{
+  "CompanyName": "Chevron Corporation",
+  "Scope1_tCO2e_M": 56000000,
+  "Scope2_tCO2e_M": 1000000,
+  "TotalEnergy_GWh_M": 249444,
+  "TotalWaterWithdrawal_m3_M": 63000000,
+  "NonFreshWaterWithdrawal_m3_M": 34000000,
+  "Employees_Total_M": 47736,
+  "InjuryRate_per1000FTE_M": 1.1
+}

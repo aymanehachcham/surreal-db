@@ -1,0 +1,53 @@
+{
+    "name": "Colgate-Palmolive Co.",
+    "url": "https://www.responsibilityreports.com/Company/colgate-palmolive-co",
+    "industry": "Personal Products",
+    "sector": "Consumer Goods",
+    "ticker": "CL",
+    "exchange": "NYSE",
+    "employees": "10,000+ Employees",
+    "location": "Based in New York CIty, New York",
+    "description": "Colgate-Palmolive Company manufactures and markets consumer products worldwide. It offers oral care products, including toothpaste, toothbrushes, and mouth rinses, as well as dental floss and pharmaceutical products for dentists and other oral health professionals; personal care products, such as liquid hand soap, shower gels, bar soaps, deodorants, antiperspirants, shampoos, and conditioners … More ; and home care products comprising laundry and dishwashing detergents, fabric conditioners, household cleaners, bleaches, dishwashing liquids, and oil soaps.",
+    "csr_urls": [
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NYSE_CL_2023.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2022.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2021.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2020.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2019.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2018.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2017.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2016.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2015.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2014.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_CL_2013.pdf"
+    ],
+    "csr_paths": [
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2023.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2022.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2021.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2020.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2019.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2018.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2017.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2016.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2015.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2014.pdf",
+        "data_lobbying/Colgate-Palmolive Co./NYSE_CL_2013.pdf"
+    ],
+    "csr_years": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2017",
+        "2016",
+        "2015",
+        "2014",
+        "2013"
+    ],
+    "number_of_csrs": 11,
+    "min_year": "2013",
+    "max_year": "2023"
+}

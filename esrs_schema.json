@@ -1,0 +1,196 @@
+{
+  "LEI": {
+    "type": "string",
+    "description": "Legal Entity Identifier (stable, unique company identifier)"
+  },
+  "CompanyName": {
+    "type": "string",
+    "description": "Official name of the company"
+  },
+  "Scope1_tCO2e_M": {
+    "type": "number",
+    "description": "Absolute Scope 1 GHG emissions in tonnes CO₂-equivalent",
+    "minimum": 0,
+    "maximum": 1e8
+  },
+  "Scope2_tCO2e_M": {
+    "type": "number",
+    "description": "Absolute Scope 2 GHG emissions in tonnes CO₂-equivalent",
+    "minimum": 0,
+    "maximum": 5e7
+  },
+  "Scope3_tCO2e_M": {
+    "type": "number",
+    "description": "Absolute Scope 3 GHG emissions in tonnes CO₂-equivalent",
+    "minimum": 0,
+    "maximum": 5e8
+  },
+  "TotalEnergy_GWh_M": {
+    "type": "number",
+    "description": "Total energy consumption in gigawatt-hours",
+    "minimum": 0,
+    "maximum": 1e3
+  },
+  "RenewableEnergy_%_Target": {
+    "type": "number",
+    "description": "Target percentage of energy consumption to be sourced from renewables",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "TotalWaterWithdrawal_m3_M": {
+    "type": "number",
+    "description": "Total water withdrawal in cubic meters",
+    "minimum": 0,
+    "maximum": 1e8
+  },
+  "WaterPerFTE_m3_M": {
+    "type": "number",
+    "description": "Water withdrawal per full-time equivalent employee (m³/FTE)",
+    "minimum": 0,
+    "maximum": 1e3
+  },
+  "TotalWaste_t_M": {
+    "type": "number",
+    "description": "Total waste generated in tonnes",
+    "minimum": 0,
+    "maximum": 5e5
+  },
+  "WasteRecycled_t_M": {
+    "type": "number",
+    "description": "Total waste recycled in tonnes",
+    "minimum": 0,
+    "maximum": 5e5
+  },
+  "WasteRecycled_%_M": {
+    "type": "number",
+    "description": "Percentage of total waste that is recycled",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "HazardousWaste_t_M": {
+    "type": "number",
+    "description": "Hazardous waste generated in tonnes",
+    "minimum": 0,
+    "maximum": 5e4
+  },
+  "HazardousWasteRecovery_%_M": {
+    "type": "number",
+    "description": "Percentage of hazardous waste recovered or treated",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "RecyclingRateProducts_%_M": {
+    "type": "number",
+    "description": "Percentage of recycled content used in products",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "RenewableTargetYear_T": {
+    "type": "integer",
+    "description": "Year by which the renewable energy target must be achieved",
+    "minimum": 2020,
+    "maximum": 2050
+  },
+  "NetZeroTargetYear_T": {
+    "type": "integer",
+    "description": "Year by which the company aims to achieve net-zero emissions",
+    "minimum": 2025,
+    "maximum": 2100
+  },
+  "Employees_Total_M": {
+    "type": "integer",
+    "description": "Total number of employees (own workforce)",
+    "minimum": 0,
+    "maximum": 1e6
+  },
+  "Contractors_%_M": {
+    "type": "number",
+    "description": "Percentage of workforce comprised of contractors vs permanent staff",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "EmployeeTurnover_%_M": {
+    "type": "number",
+    "description": "Annual employee turnover rate as a percentage",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "TrainingHoursPerEmployee_M": {
+    "type": "number",
+    "description": "Average training hours per employee per year",
+    "minimum": 0,
+    "maximum": 200
+  },
+  "InjuryRate_per1000FTE_M": {
+    "type": "number",
+    "description": "Recordable injury rate per 1 000 FTE",
+    "minimum": 0,
+    "maximum": 50
+  },
+  "WorkersValueChain_Count_M": {
+    "type": "integer",
+    "description": "Number of workers in upstream/downstream value chain",
+    "minimum": 0,
+    "maximum": 1e7
+  },
+  "CommunityInvestment_MillionEUR_M": {
+    "type": "number",
+    "description": "Annual community & social investment in million EUR",
+    "minimum": 0,
+    "maximum": 1e3
+  },
+  "CustomerComplaints_Count_M": {
+    "type": "integer",
+    "description": "Number of consumer/end-user complaints received",
+    "minimum": 0,
+    "maximum": 1e6
+  },
+  "Revenue_MillionEUR": {
+    "type": "number",
+    "description": "Annual revenue in million EUR",
+    "minimum": 0,
+    "maximum": 5e5
+  },
+  "MarketCap_MillionEUR": {
+    "type": "number",
+    "description": "Market capitalization at fiscal-year end in million EUR",
+    "minimum": 0,
+    "maximum": 2e6
+  },
+  "TotalAssets_MillionEUR": {
+    "type": "number",
+    "description": "Total assets on the balance sheet in million EUR",
+    "minimum": 0,
+    "maximum": 2e6
+  },
+  "EBITDA_Margin_%": {
+    "type": "number",
+    "description": "EBITDA divided by revenue, expressed as a percentage",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "ROA_%": {
+    "type": "number",
+    "description": "Return on assets (net income / total assets), as a percentage",
+    "minimum": -50,
+    "maximum": 50
+  },
+  "DividendYield_%": {
+    "type": "number",
+    "description": "Annual dividend per share divided by share price, as a percentage",
+    "minimum": 0,
+    "maximum": 20
+  },
+  "ESG_Rating_Score": {
+    "type": "number",
+    "description": "External ESG rating score (e.g., MSCI, Sustainalytics)",
+    "minimum": 0,
+    "maximum": 100
+  },
+  "ESRS_Alignment_Score": {
+    "type": "number",
+    "description": "ESRS alignment score based on the European Sustainability Reporting Standards",
+    "minimum": 0,
+    "maximum": 1
+  }
+}

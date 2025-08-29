@@ -1,0 +1,13 @@
+{
+  "CompanyName": "Adobe Inc.",
+  "Scope1_tCO2e_M": 9842,
+  "Scope2_tCO2e_M": 51176,
+  "Scope3_tCO2e_M": 438210,
+  "TotalEnergy_GWh_M": 208.187,
+  "RenewableEnergy_%_Target": 100,
+  "RenewableTargetYear_T": 2035,
+  "TotalWaterWithdrawal_m3_M": 260154,
+  "TotalWaste_t_M": 1802,
+  "WasteRecycled_t_M": 1257,
+  "Employees_Total_M": 22516
+}

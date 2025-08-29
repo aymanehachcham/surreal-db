@@ -1,0 +1,14 @@
+{
+  "CompanyName": "The Coca-Cola Company",
+  "TotalWaterWithdrawal_m3_M": 281991000,
+  "TotalWaste_t_M": 1269900,
+  "WasteRecycled_t_M": 1135000,
+  "WasteRecyclingRate_%_M": 89,
+  "RecyclingRateProducts_%_M": 11.5,
+  "NetZeroTargetYear_T": 2050,
+  "Employees_Total_M": 80300,
+  "GenderDistributionEmployees_%_M": 53.3,
+  "ManagementGenderDiversity_%_M": 42.5,
+  "BoardSize_M": 12,
+  "BoardGenderDiversity_%_M": 41.7
+}

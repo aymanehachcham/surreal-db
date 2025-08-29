@@ -1,0 +1,41 @@
+{
+    "name": "Coca Cola",
+    "url": "https://www.responsibilityreports.com/Company/coca-cola",
+    "industry": "Beverages - Soft Drinks",
+    "sector": "Consumer Goods",
+    "ticker": "KO",
+    "exchange": "NYSE",
+    "employees": "10,000+ Employees",
+    "location": "Based in Atlanta, Georgia",
+    "description": "The Coca-Cola Company has always placed high value on good citizenship. At the heart of business is a mission statement called the Coca-Cola Promise  âThe Coca-Cola Company exists to benefit and refresh everyone that it touches.â This basic proposition means that the companyâs business should refresh the markets, protect, preserve and enhance the environment and strengthen the community … More . Coca-Cola India provides extensive support for community programs across the country, with a focus on education, health and water conservation.",
+    "csr_urls": [
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReports/PDF/NYSE_KO_2023.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_KO_2022.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_KO_2021.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_KO_2020.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_KO_2019.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_KO_2018.pdf",
+        "https://www.responsibilityreports.com/HostedData/ResponsibilityReportArchive/c/NYSE_KO_2016.pdf"
+    ],
+    "csr_paths": [
+        "data_lobbying/Coca Cola/NYSE_KO_2023.pdf",
+        "data_lobbying/Coca Cola/NYSE_KO_2022.pdf",
+        "data_lobbying/Coca Cola/NYSE_KO_2021.pdf",
+        "data_lobbying/Coca Cola/NYSE_KO_2020.pdf",
+        "data_lobbying/Coca Cola/NYSE_KO_2019.pdf",
+        "data_lobbying/Coca Cola/NYSE_KO_2018.pdf",
+        "data_lobbying/Coca Cola/NYSE_KO_2016.pdf"
+    ],
+    "csr_years": [
+        "2023",
+        "2022",
+        "2021",
+        "2020",
+        "2019",
+        "2018",
+        "2016"
+    ],
+    "number_of_csrs": 7,
+    "min_year": "2016",
+    "max_year": "2023"
+}

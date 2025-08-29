@@ -1,0 +1,16 @@
+{
+    "CompanyName": "3M Company",
+    "Scope1_tCO2e_M": 4050000,
+    "Scope2_tCO2e_M": 1320000,
+    "Scope3_tCO2e_M": 8920000,
+    "TotalEnergy_GWh_M": 8540,
+    "RenewableEnergy_%_Target": 50,
+    "RenewableTargetYear_T": 2025,
+    "TotalWaterWithdrawal_m3_M": 41900000,
+    "TotalWaste_t_M": 235800,
+    "WasteRecycled_t_M": 228800,
+    "HazardousWaste_t_M": 50800,
+    "Employees_Total_M": 96800,
+    "InjuryRate_per1000FTE_M": 1.1
+  }
+  
